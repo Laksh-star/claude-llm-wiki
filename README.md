@@ -12,6 +12,8 @@ You curate sources and ask questions. The agent does the writing and the
 bookkeeping. Everything is plain markdown in a git repo — visible, portable,
 yours.
 
+> 📖 **New here? Start with the [User Guide](docs/USERGUIDE.md)** — what `/wiki:setup` asks, what each command does, and example sessions.
+
 ## Install (Claude Code)
 
 ```
@@ -37,6 +39,8 @@ subfolder, and:
 /wiki:qa "what do I know about X?"
 /wiki:lint --fix                 # health-check and repair backlinks
 ```
+
+See the **[User Guide](docs/USERGUIDE.md)** for a full walkthrough with example sessions.
 
 ## Commands
 
@@ -81,6 +85,10 @@ the compounding step — is in the `wiki-maintainer` skill and your generated
 The same plugin runs in Claude Cowork if you connect the vault folder. The
 terminal is the natural home (local files + git); Cowork is the away-from-desk
 option.
+
+## Documentation
+
+- **[User Guide](docs/USERGUIDE.md)** — setup questions, command-by-command examples, FAQ, troubleshooting.
 
 ## Credits
 
