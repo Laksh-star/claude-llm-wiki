@@ -1,0 +1,11 @@
+{
+  "name": "claude-llm-wiki",
+  "owner": { "name": "Lakshmi Narayana" },
+  "plugins": [
+    {
+      "name": "claude-llm-wiki",
+      "source": "./",
+      "description": "Claude Code skill + plugin for a personal LLM Wiki (Karpathy pattern). Commands: /wiki:setup, /wiki:compile, /wiki:lint, /wiki:qa, /wiki:next, /wiki:output, /wiki:triage, /wiki:log-session, /wiki:agent-export."
+    }
+  ]
+}

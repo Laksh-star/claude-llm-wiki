@@ -1,0 +1,9 @@
+{
+  "name": "claude-llm-wiki",
+  "version": "0.1.0",
+  "description": "A Claude Code skill + plugin that builds and maintains a personal LLM Wiki. Raw sources are compiled into an interlinked markdown knowledge base with domains, bridge articles, lint, Q&A, publishable outputs, and an agent-export layer. Based on Andrej Karpathy's LLM Wiki pattern.",
+  "author": { "name": "Lakshmi Narayana" },
+  "homepage": "https://github.com/Laksh-star/claude-llm-wiki",
+  "license": "MIT",
+  "keywords": ["claude", "claude-code", "claude-skill", "claude-plugin", "agent-skills", "llm-wiki", "karpathy", "knowledge-base", "pkm", "obsidian"]
+}
